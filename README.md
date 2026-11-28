@@ -1,5 +1,7 @@
 # PCB Inspect
 
+<img width="2048" height="768" alt="Inspeção de PCB Futurista (1)" src="https://github.com/user-attachments/assets/165595af-664b-4c04-972a-7316b42b91b4" />
+
 Inspeção óptica de placas de circuito impresso (PCB) pelo navegador: o usuário faz login, fotografa a placa e vê os defeitos de fabricação marcados na imagem e classificados em seis categorias. A detecção usa um YOLOv8 Small treinado com KerasCV no dataset PKU-Market-PCB.
 
 **App:** [pcb-inspect.web.app](https://pcb-inspect.web.app/)
